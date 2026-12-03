@@ -1,0 +1,2 @@
+# Projeto-biblioteca
+Um projeto realizado na fatec de rio claro para fazer uma apresentação de uma biblioteca em python, no meu caso, a biblioteca escolhida foi o pyautogui, onde ao abrir o arquivo "apresentar" ele roda a apresentação e passas os slides automaticamente
