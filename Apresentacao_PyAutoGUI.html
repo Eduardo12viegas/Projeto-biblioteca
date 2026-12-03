@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>PyAutoGUI Slides</title>
+<style>
+:root{--bg:#14161F;--card:#232634;--line:#3A3F55;--gold:#E0B84A;--text:#F2EEE3;--muted:#8A8F9C;--green:#7BC47F;--sans:Calibri,"Segoe UI",Arial,sans-serif;--serif:Georgia,"Times New Roman",serif;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;background:var(--bg);overflow:hidden;cursor:none;font-family:var(--sans);color:var(--text)}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:0 0}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .25s}
+.slide.on{opacity:1;visibility:visible}
+.abs{position:absolute}
+.title{position:absolute;left:64px;top:44px;font:700 40px/1.1 var(--serif);color:var(--gold)}
+.sub{position:absolute;left:64px;top:166px;font-size:23px;color:var(--muted)}
+.card{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.num{position:absolute;width:77px;height:77px;border-radius:50%;background:var(--gold);color:var(--bg);font:700 30px/77px var(--sans);text-align:center}
+.h{font:700 31px var(--serif)}
+.d{font-size:20px;color:var(--muted)}
+.big{position:absolute;left:90px;width:830px;top:0;height:720px;display:flex;flex-direction:column;justify-content:center;font:700 64px/1.15 var(--serif);color:var(--gold)}
+.big small{font:400 26px var(--sans);color:var(--muted);margin-top:14px}
+.ring{position:absolute;border:4px solid var(--gold);border-radius:50%}
+.cmd{font:700 20px/1.2 var(--mono);color:var(--gold)}
+.cmd span{font:400 20px var(--sans);color:var(--muted);margin-left:10px}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<!-- 1 capa -->
+<section class="slide">
+  <div class="big" style="font-size:78px">PyAutoGUI<small>Python controlando o mouse e o teclado por você</small></div>
+  <div class="ring" style="left:947px;top:64px;width:205px;height:205px"></div>
+  <div class="ring" style="left:998px;top:115px;width:103px;height:103px"></div>
+</section>
+
+<!-- 2 o que é -->
+<section class="slide">
+  <div class="title">O que é o PyAutoGUI?</div>
+  <div class="sub">Uma biblioteca Python que faz o computador usar o computador.</div>
+  <div class="card" style="left:64px;top:282px;width:358px;height:307px"><div class="num" style="left:32px;top:30px">1</div><div class="h abs" style="left:32px;top:140px">Mouse</div><div class="d abs" style="left:32px;top:192px">mover, clicar, arrastar</div></div>
+  <div class="card" style="left:461px;top:282px;width:358px;height:307px"><div class="num" style="left:32px;top:30px">2</div><div class="h abs" style="left:32px;top:140px">Teclado</div><div class="d abs" style="left:32px;top:192px">digitar e atalhos</div></div>
+  <div class="card" style="left:858px;top:282px;width:358px;height:307px"><div class="num" style="left:32px;top:30px">3</div><div class="h abs" style="left:32px;top:140px">Tela</div><div class="d abs" style="left:32px;top:192px">prints e reconhecer imagens</div></div>
+</section>
+
+<!-- 3 aplicações -->
+<section class="slide">
+  <div class="title">Aplicações</div>
+  <div class="card" style="left:64px;top:192px;width:358px;height:192px"><div class="h abs" style="left:32px;top:30px;font-size:28px;color:var(--gold)">Cadastros</div><div class="d abs" style="left:32px;top:92px;width:300px">preencher sistemas e formulários</div></div>
+  <div class="card" style="left:461px;top:192px;width:358px;height:192px"><div class="h abs" style="left:32px;top:30px;font-size:28px;color:var(--gold)">Planilhas</div><div class="d abs" style="left:32px;top:92px;width:300px">copiar e colar dados em massa</div></div>
+  <div class="card" style="left:858px;top:192px;width:358px;height:192px"><div class="h abs" style="left:32px;top:30px;font-size:28px;color:var(--gold)">Testes</div><div class="d abs" style="left:32px;top:92px;width:300px">testar telas e interfaces</div></div>
+  <div class="card" style="left:64px;top:416px;width:358px;height:192px"><div class="h abs" style="left:32px;top:30px;font-size:28px;color:var(--gold)">Relatórios</div><div class="d abs" style="left:32px;top:92px;width:300px">tirar prints e gerar arquivos</div></div>
+  <div class="card" style="left:461px;top:416px;width:358px;height:192px"><div class="h abs" style="left:32px;top:30px;font-size:28px;color:var(--gold)">Bots e jogos</div><div class="d abs" style="left:32px;top:92px;width:300px">reagir ao que aparece na tela</div></div>
+  <div class="card" style="left:858px;top:416px;width:358px;height:192px"><div class="h abs" style="left:32px;top:30px;font-size:28px;color:var(--gold)">Demonstrações</div><div class="d abs" style="left:32px;top:92px;width:300px">como esta apresentação</div></div>
+</section>
+
+<!-- 4 projeto 1 -->
+<section class="slide">
+  <div class="big">Projeto: Cadastro Automático</div>
+  <div class="ring" style="left:947px;top:64px;width:205px;height:205px"></div>
+  <div class="ring" style="left:998px;top:115px;width:103px;height:103px"></div>
+</section>
+
+<!-- 5 o problema -->
+<section class="slide">
+  <div class="big" style="font-size:78px">O problema</div>
+  <div class="ring" style="left:947px;top:64px;width:205px;height:205px"></div>
+  <div class="ring" style="left:998px;top:115px;width:103px;height:103px"></div>
+</section>
+
+<!-- 6 agora a execução -->
+<section class="slide">
+  <div class="big">Agora, a execução</div>
+  <div class="ring" style="left:947px;top:64px;width:205px;height:205px"></div>
+  <div class="ring" style="left:998px;top:115px;width:103px;height:103px"></div>
+</section>
+
+<!-- 7 projeto 2 intro -->
+<section class="slide">
+  <div class="title">Projeto 2: desenhando no Paint</div>
+  <div class="card" style="left:64px;top:230px;width:358px;height:256px"><div class="abs" style="left:32px;top:26px;font:700 42px var(--serif);color:var(--gold)">1</div><div class="abs" style="left:32px;top:110px;font:700 28px var(--sans)">Você desenha</div><div class="d abs" style="left:32px;top:158px;font-size:19px">alguns segundos à mão</div></div>
+  <div class="card" style="left:461px;top:230px;width:358px;height:256px"><div class="abs" style="left:32px;top:26px;font:700 42px var(--serif);color:var(--gold)">2</div><div class="abs" style="left:32px;top:110px;font:700 28px var(--sans)">Ele apaga</div><div class="d abs" style="left:32px;top:158px;font-size:19px">limpa o Paint inteiro</div></div>
+  <div class="card" style="left:858px;top:230px;width:358px;height:256px"><div class="abs" style="left:32px;top:26px;font:700 42px var(--serif);color:var(--gold)">3</div><div class="abs" style="left:32px;top:110px;font:700 28px var(--sans)">Ele redesenha</div><div class="d abs" style="left:32px;top:158px;font-size:19px;width:300px">contornos de uma imagem, sozinho</div></div>
+  <div class="abs" style="left:64px;top:560px;font-size:19px;font-style:italic;color:var(--muted)">Usa PyAutoGUI + OpenCV</div>
+</section>
+
+<!-- 8 comandos (metade esquerda) -->
+<section class="slide">
+  <div class="title" style="left:51px;top:34px;font-size:36px">Principais comandos</div>
+  <div class="abs" style="left:51px;top:126px;width:590px;display:flex;flex-direction:column;gap:17px">
+    <div class="cmd">moveTo(x, y)<span>move o mouse</span></div>
+    <div class="cmd">click() / doubleClick()<span>clica</span></div>
+    <div class="cmd">mouseDown() / mouseUp()<span>segura e solta o botão</span></div>
+    <div class="cmd">dragTo(x, y)<span>arrasta</span></div>
+    <div class="cmd">write("texto")<span>digita</span></div>
+    <div class="cmd">press("enter")<span>aperta uma tecla</span></div>
+    <div class="cmd">hotkey("ctrl", "s")<span>atalho</span></div>
+    <div class="cmd">screenshot()<span>tira um print</span></div>
+    <div class="cmd">locateOnScreen(img)<span>acha imagem na tela</span></div>
+    <div class="cmd">position() / size()<span>posição do mouse / tela</span></div>
+  </div>
+  <div class="abs" style="left:51px;top:650px;font-size:18px;font-style:italic;color:var(--green)">FAILSAFE: mouse no canto da tela para tudo.</div>
+  <div class="abs" style="left:666px;top:38px;width:576px;height:644px;border:2px dashed var(--line)"></div>
+  <div class="abs" style="left:666px;top:340px;width:576px;text-align:center;font-size:22px;color:var(--line)">Área do Paint</div>
+</section>
+
+<!-- 9 projeto 3 -->
+<section class="slide">
+  <div class="big" style="font-size:56px">Projeto 3: Jogo do Dinossauro<small>Detecta o cacto pelos pixels da tela e pula sozinho</small></div>
+  <div class="ring" style="left:947px;top:64px;width:205px;height:205px"></div>
+  <div class="ring" style="left:998px;top:115px;width:103px;height:103px"></div>
+</section>
+
+<!-- 10 agora a execução -->
+<section class="slide">
+  <div class="big">Agora, a execução</div>
+  <div class="ring" style="left:947px;top:64px;width:205px;height:205px"></div>
+  <div class="ring" style="left:998px;top:115px;width:103px;height:103px"></div>
+</section>
+
+<!-- 11 final -->
+<section class="slide">
+  <div class="abs" style="left:0;width:1280px;top:130px;text-align:center;font:700 112px var(--mono);color:var(--gold)">pyautogui</div>
+  <div class="abs" style="left:0;width:1280px;top:380px;text-align:center;font:400 42px var(--serif)">Obrigado pela atenção</div>
+  <div class="abs" style="left:0;width:1280px;top:520px;text-align:center;font:400 28px var(--mono);color:var(--green)">pip install pyautogui</div>
+</section>
+
+</div>
+<script>
+const slides=[...document.querySelectorAll('.slide')], stage=document.getElementById('stage');
+let atual=0, buf='', t;
+function ajustar(){const k=Math.min(innerWidth/1280,innerHeight/720);
+  stage.style.transform=`scale(${k}) translate(-50%,-50%)`;}
+function ir(n){atual=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('on',i===atual));}
+addEventListener('resize',ajustar);ajustar();ir(0);
+addEventListener('keydown',e=>{
+  if(/^[0-9]$/.test(e.key)){buf+=e.key;clearTimeout(t);t=setTimeout(()=>buf='',2000);return;}
+  if(e.key==='Enter'&&buf){ir(parseInt(buf,10)-1);buf='';return;}
+  if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(e.key)){ir(atual+1);e.preventDefault();}
+  else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){ir(atual-1);e.preventDefault();}
+  else if(e.key==='Home')ir(0); else if(e.key==='End')ir(slides.length-1);
+});
+</script>
+</body>
+</html>

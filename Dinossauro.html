@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Dino</title>
+<style>
+html,body{margin:0;height:100%;background:#f7f7f7;overflow:hidden;cursor:none}
+canvas{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);image-rendering:pixelated}
+</style>
+</head>
+<body>
+<canvas id="c" width="600" height="200"></canvas>
+<script>
+// Jogo do dinossauro offline (cópia simples do jogo do Chrome). ESPAÇO ou ↑ pula.
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+const COR = '#535353', FUNDO = '#f7f7f7', CHAO = 177;
+
+function ajustar() {
+  const s = Math.min(innerWidth * 0.7 / 600, innerHeight * 0.6 / 200);
+  cv.style.width = 600 * s + 'px';
+  cv.style.height = 200 * s + 'px';
+}
+addEventListener('resize', ajustar); ajustar();
+
+const TIPOS = [{n:1,w:17,h:35},{n:1,w:17,h:35},{n:1,w:25,h:50},{n:2,w:17,h:35}];   // sem cacto triplo
+let estado = 'parado', vel, dist, tempo, h, vy, obst, tracos, fimEm = 0, ultimo = 0;
+
+function resetar() {
+  vel = 360; dist = 0; tempo = 0; h = 0; vy = 0; obst = [];
+  tracos = Array.from({length: 24}, () => ({x: Math.random() * 600, o: 4 + Math.random() * 12, w: 2 + Math.random() * 6}));
+}
+resetar();
+
+function pular() { if (h === 0) vy = 600; }
+
+addEventListener('keydown', e => {
+  if (e.key !== ' ' && e.key !== 'ArrowUp') return;
+  e.preventDefault();
+  const agora = performance.now();
+  if (estado === 'parado') { estado = 'jogando'; ultimo = agora; pular(); }
+  else if (estado === 'fim' && agora - fimEm > 500) { resetar(); estado = 'jogando'; ultimo = agora; pular(); }
+  else if (estado === 'jogando') pular();
+});
+
+function criar() {
+  const t = TIPOS[Math.floor(Math.random() * TIPOS.length)];
+  const w = t.n * t.w;
+  const folga = vel * 0.85 + w;                  // espaço grande: dá tempo de pousar e pular de novo
+  obst.push({x: 600, w, h: t.h, n: t.n, uw: t.w, folga: folga * (1 + Math.random() * 0.4)});
+}
+
+function atualizar(dt) {
+  tempo += dt;
+  vel = Math.min(360 + 3.6 * tempo, 780);
+  dist += vel * dt;
+  tracos.forEach(t => { t.x -= vel * dt; if (t.x < -10) t.x += 610; });
+  obst.forEach(o => o.x -= vel * dt);
+  obst = obst.filter(o => o.x + o.w > -5);
+  const u = obst[obst.length - 1];
+  if (tempo > 2 && (!u || u.x + u.w + u.folga < 600)) criar();
+
+  if (h > 0 || vy > 0) {                      // no ar
+    h += vy * dt; vy -= 2160 * dt;
+    if (h <= 0) { h = 0; vy = 0; }
+  }
+  // colisão (caixas um pouco menores que os desenhos)
+  const dx = 56, dw = 32, dBaixo = CHAO - h - 2, dCima = CHAO - h - 44;
+  for (const o of obst) {
+    const ox = o.x + 3, ow = o.w - 6, oCima = CHAO - o.h + 3, oBaixo = CHAO;
+    if (dx < ox + ow && dx + dw > ox && dCima < oBaixo && dBaixo > oCima) { estado = 'fim'; fimEm = performance.now(); }
+  }
+}
+
+const f = (x, y, w, hh) => ctx.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(hh));
+
+function cacto(x, topo, n, w, hh) {
+  for (let i = 0; i < n; i++) {
+    const X = x + i * w, s = Math.round(w * 0.4), cx = Math.round((w - s) / 2);
+    f(X + cx, topo, s, hh);                                         // tronco
+    f(X, topo + hh * 0.35, cx + 1, s * 0.6); f(X, topo + hh * 0.2, w * 0.18, hh * 0.3);                    // braço esq.
+    f(X + w - cx - 1, topo + hh * 0.45, cx + 1, s * 0.6); f(X + w - w * 0.18, topo + hh * 0.3, w * 0.18, hh * 0.3); // braço dir.
+  }
+}
+
+function dino(x, topo, quadro) {
+  const R = [[12,0,10,6],[12,6,7,1],[11,7,6,2],[5,8,13,10],[2,9,3,4],[0,8,2,3],[6,18,9,1],[18,12,3,2]];
+  const A = quadro ? [[7,19,3,5],[7,23,5,1],[13,19,3,3]] : [[13,19,3,5],[13,23,5,1],[7,19,3,3]];
+  [...R, ...A].forEach(([a, b, c, d]) => f(x + a * 2, topo + b * 2, c * 2, d * 2));
+  ctx.fillStyle = FUNDO; f(x + 28, topo + 2, 4, 4); ctx.fillStyle = COR;   // olho
+}
+
+function desenhar() {
+  ctx.fillStyle = FUNDO; ctx.fillRect(0, 0, 600, 200);
+  ctx.fillStyle = COR;
+  f(0, CHAO, 600, 2);                                                // linha do chão
+  tracos.forEach(t => f(t.x, CHAO + t.o, t.w, 2));
+  obst.forEach(o => cacto(o.x, CHAO - o.h, o.n, o.uw, o.h));
+  const quadro = estado === 'jogando' && h === 0 ? Math.floor(tempo * 10) % 2 : 0;
+  dino(50, CHAO - 48 - h, quadro);
+  ctx.font = 'bold 14px Consolas, monospace'; ctx.textAlign = 'right';
+  ctx.fillText(String(Math.floor(dist * 0.025)).padStart(5, '0'), 590, 20);
+  ctx.textAlign = 'center';
+  if (estado === 'parado') ctx.fillText('Pressione ESPAÇO', 300, 100);
+  if (estado === 'fim') { ctx.font = 'bold 16px Consolas, monospace'; ctx.fillText('G A M E   O V E R', 300, 30); }
+}
+
+function loop(agora) {
+  const dt = Math.min((agora - ultimo) / 1000, 0.05);
+  ultimo = agora;
+  if (estado === 'jogando') atualizar(dt);
+  desenhar();
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(t => { ultimo = t; loop(t); });
+</script>
+</body>
+</html>

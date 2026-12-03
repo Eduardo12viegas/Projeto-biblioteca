@@ -1,0 +1,121 @@
+nome,codigo,categoria,preco,qtd,desc
+Removedor de Gordura,P001,Limpeza,16.88,63,Removedor de Gordura - item de limpeza
+Lenço de Papel,P002,Higiene,7.82,32,Lenço de Papel - item de higiene
+Lapis,P003,Papelaria,15.91,76,Lapis - item de papelaria
+Flanela,P004,Limpeza,8.06,61,Flanela - item de limpeza
+Multiuso,P005,Limpeza,24.89,171,Multiuso - item de limpeza
+Sabonete,P006,Higiene,17.29,146,Sabonete - item de higiene
+Pao de Forma,P007,Alimentos,6.58,93,Pao de Forma - item de alimentos
+Estojo,P008,Papelaria,13.85,145,Estojo - item de papelaria
+Cabo USB-C,P009,Eletronicos,50.92,45,Cabo USB-C - item de eletronicos
+Pen Drive 32GB,P010,Eletronicos,64.97,132,Pen Drive 32GB - item de eletronicos
+Caixa de Som,P011,Eletronicos,107.97,169,Caixa de Som - item de eletronicos
+Caneta Preta,P012,Papelaria,22.12,32,Caneta Preta - item de papelaria
+Sabonete Liquido,P013,Higiene,17.56,140,Sabonete Liquido - item de higiene
+Pano de Chao,P014,Limpeza,23.83,47,Pano de Chao - item de limpeza
+Refrigerante Cola,P015,Bebidas,7.49,80,Refrigerante Cola - item de bebidas
+Acucar Refinado,P016,Alimentos,6.79,194,Acucar Refinado - item de alimentos
+Teclado Basico,P017,Eletronicos,229.59,150,Teclado Basico - item de eletronicos
+Saco de Lixo,P018,Limpeza,19.06,56,Saco de Lixo - item de limpeza
+Alcool em Gel,P019,Higiene,27.80,158,Alcool em Gel - item de higiene
+Mouse sem Fio,P020,Eletronicos,77.92,59,Mouse sem Fio - item de eletronicos
+Rodo,P021,Limpeza,12.31,59,Rodo - item de limpeza
+Achocolatado,P022,Alimentos,6.78,102,Achocolatado - item de alimentos
+Chocolate em Barra,P023,Alimentos,28.83,92,Chocolate em Barra - item de alimentos
+Esponja de Banho,P024,Higiene,11.75,9,Esponja de Banho - item de higiene
+Molho de Tomate,P025,Alimentos,29.49,184,Molho de Tomate - item de alimentos
+Suco de Uva,P026,Bebidas,59.16,64,Suco de Uva - item de bebidas
+Cotonete,P027,Higiene,19.44,44,Cotonete - item de higiene
+Macarrao Espaguete,P028,Alimentos,11.26,193,Macarrao Espaguete - item de alimentos
+Clips,P029,Papelaria,3.85,108,Clips - item de papelaria
+Kombucha,P030,Bebidas,24.63,168,Kombucha - item de bebidas
+Suco de Maca,P031,Bebidas,7.07,167,Suco de Maca - item de bebidas
+Caneta Azul,P032,Papelaria,25.93,23,Caneta Azul - item de papelaria
+Agua de Coco,P033,Bebidas,24.10,58,Agua de Coco - item de bebidas
+Extensao Eletrica,P034,Eletronicos,100.07,40,Extensao Eletrica - item de eletronicos
+Cafe Pronto,P035,Bebidas,56.39,170,Cafe Pronto - item de bebidas
+Sabao em Po,P036,Limpeza,22.32,25,Sabao em Po - item de limpeza
+Talco,P037,Higiene,26.73,83,Talco - item de higiene
+Calculadora,P038,Eletronicos,201.14,113,Calculadora - item de eletronicos
+Papel Higienico,P039,Higiene,14.74,121,Papel Higienico - item de higiene
+Caderno,P040,Papelaria,2.95,13,Caderno - item de papelaria
+Sal Refinado,P041,Alimentos,36.01,27,Sal Refinado - item de alimentos
+Adaptador Bluetooth,P042,Eletronicos,146.92,72,Adaptador Bluetooth - item de eletronicos
+Leite Integral,P043,Bebidas,52.39,102,Leite Integral - item de bebidas
+Alcool 70,P044,Limpeza,12.93,68,Alcool 70 - item de limpeza
+Carregador USB,P045,Eletronicos,68.83,13,Carregador USB - item de eletronicos
+Post-it,P046,Papelaria,26.05,18,Post-it - item de papelaria
+Enxaguante Bucal,P047,Higiene,26.65,72,Enxaguante Bucal - item de higiene
+Agua com Gas,P048,Bebidas,35.91,185,Agua com Gas - item de bebidas
+Sabao em Barra,P049,Limpeza,7.94,91,Sabao em Barra - item de limpeza
+Protetor Solar,P050,Higiene,25.73,134,Protetor Solar - item de higiene
+Suporte para Celular,P051,Eletronicos,192.61,33,Suporte para Celular - item de eletronicos
+Pilha AA,P052,Eletronicos,220.95,85,Pilha AA - item de eletronicos
+Controle Remoto,P053,Eletronicos,104.68,124,Controle Remoto - item de eletronicos
+Granola,P054,Alimentos,31.08,45,Granola - item de alimentos
+Fuba,P055,Alimentos,38.42,91,Fuba - item de alimentos
+Pente,P056,Higiene,6.02,97,Pente - item de higiene
+Limpador Perfumado,P057,Limpeza,3.16,186,Limpador Perfumado - item de limpeza
+Grampeador,P058,Papelaria,20.53,170,Grampeador - item de papelaria
+Vassoura,P059,Limpeza,8.83,160,Vassoura - item de limpeza
+Cabo HDMI,P060,Eletronicos,204.19,107,Cabo HDMI - item de eletronicos
+Energetico,P061,Bebidas,6.96,174,Energetico - item de bebidas
+Creme Dental,P062,Higiene,21.41,142,Creme Dental - item de higiene
+Refrigerante Limao,P063,Bebidas,42.23,61,Refrigerante Limao - item de bebidas
+Farinha de Trigo,P064,Alimentos,24.85,13,Farinha de Trigo - item de alimentos
+Vinho Tinto,P065,Bebidas,50.54,46,Vinho Tinto - item de bebidas
+Leite em Po,P066,Alimentos,13.28,60,Leite em Po - item de alimentos
+Apontador,P067,Papelaria,16.64,190,Apontador - item de papelaria
+Papel Sulfite,P068,Papelaria,13.28,124,Papel Sulfite - item de papelaria
+Agenda,P069,Papelaria,13.23,76,Agenda - item de papelaria
+Biscoito Recheado,P070,Alimentos,3.98,55,Biscoito Recheado - item de alimentos
+Refrigerante Guarana,P071,Bebidas,50.28,163,Refrigerante Guarana - item de bebidas
+Atum em Lata,P072,Alimentos,23.16,61,Atum em Lata - item de alimentos
+Desodorante,P073,Higiene,12.18,80,Desodorante - item de higiene
+Detergente,P074,Limpeza,8.27,66,Detergente - item de limpeza
+Agua Mineral 1500ml,P075,Bebidas,44.59,142,Agua Mineral 1500ml - item de bebidas
+Fio Dental,P076,Higiene,3.09,189,Fio Dental - item de higiene
+Escova de Dente,P077,Higiene,23.27,169,Escova de Dente - item de higiene
+Tesoura,P078,Papelaria,17.71,67,Tesoura - item de papelaria
+Limpa Vidros,P079,Limpeza,18.68,107,Limpa Vidros - item de limpeza
+Envelope,P080,Papelaria,14.42,24,Envelope - item de papelaria
+Amaciante,P081,Limpeza,4.88,129,Amaciante - item de limpeza
+Fone de Ouvido,P082,Eletronicos,175.88,19,Fone de Ouvido - item de eletronicos
+Esponja de Cozinha,P083,Limpeza,5.82,126,Esponja de Cozinha - item de limpeza
+Fita Adesiva,P084,Papelaria,16.55,40,Fita Adesiva - item de papelaria
+Lamina de Barbear,P085,Higiene,13.10,46,Lamina de Barbear - item de higiene
+Borracha,P086,Papelaria,20.40,59,Borracha - item de papelaria
+Regua,P087,Papelaria,28.13,151,Regua - item de papelaria
+Leite de Aveia,P088,Bebidas,16.95,123,Leite de Aveia - item de bebidas
+Cha Gelado,P089,Bebidas,53.47,97,Cha Gelado - item de bebidas
+Maionese,P090,Alimentos,25.34,16,Maionese - item de alimentos
+Lapis de Cor,P091,Papelaria,8.21,53,Lapis de Cor - item de papelaria
+Agua Sanitaria,P092,Limpeza,14.72,37,Agua Sanitaria - item de limpeza
+Hidratante,P093,Higiene,26.50,81,Hidratante - item de higiene
+Luva de Limpeza,P094,Limpeza,11.22,137,Luva de Limpeza - item de limpeza
+Balde,P095,Limpeza,23.44,198,Balde - item de limpeza
+Mousepad,P096,Eletronicos,134.74,28,Mousepad - item de eletronicos
+Limonada,P097,Bebidas,12.75,191,Limonada - item de bebidas
+Relogio Digital,P098,Eletronicos,155.16,103,Relogio Digital - item de eletronicos
+Cha de Camomila,P099,Bebidas,41.20,184,Cha de Camomila - item de bebidas
+Hub USB,P100,Eletronicos,47.81,195,Hub USB - item de eletronicos
+Arroz 5kg,P101,Alimentos,26.66,11,Arroz 5kg - item de alimentos
+Webcam HD,P102,Eletronicos,122.83,72,Webcam HD - item de eletronicos
+Pasta Arquivo,P103,Papelaria,20.11,95,Pasta Arquivo - item de papelaria
+Cafe Torrado,P104,Alimentos,11.61,159,Cafe Torrado - item de alimentos
+Power Bank,P105,Eletronicos,190.55,114,Power Bank - item de eletronicos
+Isotonico,P106,Bebidas,15.99,79,Isotonico - item de bebidas
+Shampoo,P107,Higiene,26.24,7,Shampoo - item de higiene
+Condicionador,P108,Higiene,21.37,34,Condicionador - item de higiene
+Lampada LED,P109,Eletronicos,225.99,107,Lampada LED - item de eletronicos
+Suco de Laranja,P110,Bebidas,10.12,101,Suco de Laranja - item de bebidas
+Cerveja Lata,P111,Bebidas,18.84,167,Cerveja Lata - item de bebidas
+Marca Texto,P112,Papelaria,6.52,29,Marca Texto - item de papelaria
+Pa de Lixo,P113,Limpeza,3.46,146,Pa de Lixo - item de limpeza
+Milho Verde,P114,Alimentos,19.62,76,Milho Verde - item de alimentos
+Feijao Preto 1kg,P115,Alimentos,30.44,67,Feijao Preto 1kg - item de alimentos
+Cola Branca,P116,Papelaria,23.75,109,Cola Branca - item de papelaria
+Absorvente,P117,Higiene,29.24,200,Absorvente - item de higiene
+Desinfetante,P118,Limpeza,20.95,199,Desinfetante - item de limpeza
+Oleo de Soja,P119,Alimentos,4.10,60,Oleo de Soja - item de alimentos
+Aveia em Flocos,P120,Alimentos,32.95,6,Aveia em Flocos - item de alimentos
